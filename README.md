@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Shane 👋
 
-<!--
-**shaneamoe/shaneamoe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a senior Electronic Systems Engineering Technology (ESET) student at Texas A&M University with minors in Computer Science and Cybersecurity. 
 
-Here are some ideas to get you started:
+## 🔍 What I'm Interested in Learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Using AI for business and automation
+- Full-stack web development  
+
+## 🛠️ What I'm Working On
+
+- Financial dashboards for Texas A&M Solar Car Racing
+- Consulting projects through TASK Consulting  
+- Research Paper involving System Dynamics and Agriculture
+
+## 🎮 Favorite Hobbies
+
+- Going to the gym  
+- Working on side projects and business    
+- Playing basketball
+- Going out with friends
+
+Thanks for stopping by my profile!
